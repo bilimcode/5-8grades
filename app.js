@@ -14,8 +14,9 @@ const MULTI_FORM_LESSONS = {
         'https://forms.gle/TWWC5ai7mqn6CzrN6'
     ],
     "6 Класс_15": [
-        // 'ссылка_вариант_1',
-        // 'ссылка_вариант_2'
+        'https://forms.gle/9Y1RyNwKngJB1xfx6',
+        'https://forms.gle/pawzibxa3JCgLRK26',
+        'https://forms.gle/egm2dVh3fiWVgGym7'
     ],
     "6 Класс_25": [
         // Добавьте ссылки при необходимости
