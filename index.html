@@ -4,7 +4,6 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Билим-код. Мидл</title>
-    <!-- Иконки FontAwesome и шрифт Nunito -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
@@ -17,7 +16,6 @@
     </header>
 
     <div class="container">
-        <!-- Навигационные крошки -->
         <div class="breadcrumbs">
             <span id="bc-subject" class="active"><i class="fa-solid fa-book"></i> Предмет</span>
             <i class="fa-solid fa-chevron-right"></i>
@@ -28,7 +26,6 @@
             <span id="bc-lessons"><i class="fa-solid fa-list-check"></i> Уроки</span>
         </div>
 
-        <!-- ШАГ 1: Выбор предмета -->
         <div id="step-1" class="step-page active">
             <h2>Выберите предмет</h2>
             <div class="grid">
@@ -43,15 +40,10 @@
             </div>
         </div>
 
-        <!-- ШАГ 2: Выбор класса -->
         <div id="step-2" class="step-page">
             <button class="btn-back" onclick="goToStep(1)"><i class="fa-solid fa-arrow-left"></i> Назад к предметам</button>
             <h2>Выберите ваш класс</h2>
             <div class="grid">
-                <div class="card-btn" onclick="selectClass('4 Класс')">
-                    <i class="fa-solid fa-shapes"></i>
-                    <span>4 Класс</span>
-                </div>
                 <div class="card-btn" onclick="selectClass('5 Класс')">
                     <i class="fa-solid fa-shapes"></i>
                     <span>5 Класс</span>
@@ -71,13 +63,12 @@
             </div>
         </div>
 
-        <!-- ШАГ 3: Ввод одноразового пароля -->
         <div id="step-3" class="step-page">
             <button class="btn-back" onclick="goToStep(2)"><i class="fa-solid fa-arrow-left"></i> Назад к выбору класса</button>
             <div class="password-box">
                 <h2>Введите одноразовый пароль</h2>
                 <div class="timer-badge">
-                    <i class="fa-solid fa-clock"></i> Пароль обновится через: <span id="seconds-left">60</span>с
+                    <i class="fa-solid fa-clock"></i> Пароль обновится через: <span id="seconds-left">60:00</span>
                 </div>
                 <div class="input-group">
                     <input type="text" id="pass-input" maxlength="6" placeholder="000000" autocomplete="off">
@@ -87,17 +78,16 @@
             </div>
         </div>
 
-        <!-- ШАГ 4: Список уроков -->
         <div id="step-4" class="step-page">
-            <button class="btn-back" onclick="goToStep(3)"><i class="fa-solid fa-lock"></i> Выйти</button>
-            <h2 id="lessons-heading">Уроки</h2>
-            <div class="lessons-grid" id="lessons-container">
-                <!-- Уроки подгружаются динамически -->
+            <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
+                <button class="btn-back" onclick="goToStep(3)"><i class="fa-solid fa-lock"></i> Выйти</button>
+                <button class="btn-back" onclick="resetPcNumber()"><i class="fa-solid fa-desktop"></i> Сменить ПК</button>
             </div>
+            <h2 id="lessons-heading">Уроки</h2>
+            <div class="lessons-grid" id="lessons-container"></div>
         </div>
     </div>
 
-    <!-- Подключаем скрипты: сначала данные со ссылками, затем логику приложения -->
     <script src="lessonsData.js"></script>
     <script src="app.js"></script>
 </body>
